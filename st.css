@@ -8,8 +8,13 @@ body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   overflow-x: hidden;
   overflow-y: auto;
-  background: #0a0a0a;
+  background: linear-gradient(180deg, #181e37 0%, #181e37 100%);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
   color: white;
+  display: flex;
+  flex-direction: column;
 }
 
 #cloud-overlay {
@@ -195,7 +200,8 @@ nav a {
   letter-spacing: 1px;
 }
 
-nav a:hover {
+nav a:hover,
+nav a.active {
   color: #00ffff;
 }
 
@@ -220,7 +226,7 @@ nav a:hover {
   left: 0;
   right: 0;
   bottom: 0;
-  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000"><circle cx="500" cy="500" r="200" fill="none" stroke="%2300ffff" stroke-width="1" opacity="0.1"/><circle cx="500" cy="500" r="300" fill="none" stroke="%2300ffff" stroke-width="1" opacity="0.05"/></svg>') center/cover;
+  background: url('data:image/svg+xml,') center/cover;
   animation: rotate 30s linear infinite;
 }
 
@@ -383,6 +389,92 @@ nav a:hover {
   margin: 0;
 }
 
+/* Recognition Section */
+.recognition {
+  background: #181e37;         
+  padding: 5rem 2rem;
+  position: relative;
+  z-index: 1;
+  border: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  outline: none !important;
+}
+
+.recognition h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #00ffff;
+  text-shadow: 0 0 12px rgba(0, 255, 255, 0.7);
+}
+
+.recognition p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: #99ffffcc;
+  font-weight: 400;
+}
+
+.recognition-clips {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.recognition-clips video,
+.recognition-clips iframe {
+  max-width: 600px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .recognition {
+    padding: 3rem 1rem;
+    margin: 2rem 1rem;
+  }
+
+  .recognition h2 {
+    font-size: 2rem;
+  }
+
+  .recognition-clips {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .recognition-clips video,
+  .recognition-clips iframe {
+    max-width: 100%;
+  }
+}
+.logo-img {
+  width: 30px;
+  height: 30px;
+  margin-right: 12px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  margin-right: 10px;
+}
+
+.logo-img img {
+  padding-right: 5px;
+  width: 100px; 
+  height: 100px;
+  object-fit: contain;
+}
+.recognition{
+  margin-top: 5px;
+}
+
 /* Benefits Section */
 .benefits {
   padding: 5rem 2rem;
@@ -498,6 +590,19 @@ nav a:hover {
   margin-top: 2rem;
   text-transform: uppercase;
   letter-spacing: 2px;
+}
+
+.overview,
+.benefits,
+.recognition,
+.qr-section {
+  background: #101427;
+  padding: 4rem 2rem;
+  margin: 0;
+  position: relative;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  border: none !important;
 }
 
 /* Footer */
@@ -727,94 +832,6 @@ footer {
   }
 }
 
-/* Recognition Section */
-.recognition {
-  padding: 4rem 2rem;
-  background: linear-gradient(135deg, #0a0a0a 0%, #16213e 100%);
-  max-width: 1000px;
-  margin: 3rem auto;
-  border: 2px solid rgba(0, 255, 255, 0.3);
-  border-radius: 10px;
-  text-align: center;
-  color: #00ffff;
-  box-shadow: 0 0 30px rgba(0, 255, 255, 0.15);
-  position: relative;
-  z-index: 10;
-}
-
-.recognition h2 {
-  font-size: 2.5rem;
-  margin-bottom: 1.5rem;
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  color: #00ffff;
-  text-shadow: 0 0 12px rgba(0, 255, 255, 0.7);
-}
-
-.recognition p {
-  font-size: 1.1rem;
-  margin-bottom: 2rem;
-  color: #99ffffcc;
-  font-weight: 400;
-}
-
-.recognition-clips {
-  display: flex;
-  justify-content: center;
-  gap: 2rem;
-  flex-wrap: wrap;
-}
-
-.recognition-clips video,
-.recognition-clips iframe {
-  max-width: 600px;
-  width: 100%;
-  border-radius: 10px;
-  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
-  outline: none;
-}
-
-@media (max-width: 768px) {
-  .recognition {
-    padding: 3rem 1rem;
-    margin: 2rem 1rem;
-  }
-
-  .recognition h2 {
-    font-size: 2rem;
-  }
-
-  .recognition-clips {
-    flex-direction: column;
-    gap: 1.5rem;
-  }
-
-  .recognition-clips video,
-  .recognition-clips iframe {
-    max-width: 100%;
-  }
-}
-.logo-img {
-  width: 30px;
-  height: 30px;
-  margin-right: 12px;
-  border-radius: 6px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: transparent;
-  margin-right: 10px;
-}
-
-.logo-img img {
-  padding-right: 5px;
-  width: 100px; 
-  height: 100px;
-  object-fit: contain;
-}
-.recognition{
-  margin-top: 5px;
-}
 main {
       padding: 5rem 2rem;
       max-width: 1000px;
