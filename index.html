@@ -13,7 +13,7 @@
   <body>
     <nav>
       <div class="nav-container">
-        <div class="logo-img"><img src="SkyPulse.png" alt="slypulse logo"></div>
+        <div class="logo-img"><img src="SkyPulse.png" alt="slypulse logo" style="border: block; margin: 0 auto;"></div>
         <ul>
           <li><a href="#hero" onclick="scrollToSection('hero')">Home</a></li>
           <li><a href="#apply" onclick="scrollToSection('apply')">Apply</a></li>
@@ -25,24 +25,18 @@
     <div id="main-content">
       <section id="hero" class="hero">
         <div class="hero-content">
-          <h1>SkyPulse</h1>
+          <div class="logo-img" id="hero-logo"><img src="SkyPulse.png" alt="slypulse logo" /></div>
           <div class="subtitle">EXPANSION NEXUS</div>
           <div class="tagline">- CONNECTING THE BEYOND -</div>
           <p>
-            An expansion of IEEE SkyPulse, Nexus aims to actively integrate all
-            monitoring systems into a unified, scalable platform for real-time
+            An expansion of SkyPulse, Nexus aims to actively integrate all
+            monitoring systems into a decentralized, scalable platform for real-time
             Earth observation and prediction, bridging multiple sectors of
             communication technology.
           </p>
           <button class="cta-button" onclick="scrollToSection('overview')">
             Explore Mission
-          </button>
-          <button
-            class="hero-join-btn"
-            onclick="window.open('https://forms.gle/n4g6HS8ncxMfbmNf8','_blank')"
-          >
-            Join Project
-          </button>
+          </button>   
         </div>
       </section>
 
@@ -127,13 +121,13 @@
       <div class="media-item">
         <img src="SkyPulse_featurette_VTU-TCOE.jpg" alt="SkyPulse Sensor Node Version 1.0 Demonstration" />
         <p class="media-description">
-          Displayed during the inauguration of the VTU-VRIF-TCOE Hub and Spoke of Excellence on July 10, 2025, Project SkyPulse was presented to Shri Jyotiraditya M. Scindia, Hon’ble Union Minister of Communications; Shri Sharan Prakash Patil, Hon’ble Minister for Medical Education, Karnataka; and Dr. S. Vidyashankar, Hon’ble Vice-Chancellor of VTU. Developed by IEEE BMSIT students and ComSoc ExCom members, and guided by Dr. Anitha V. R., the pilot phase features SDR-enabled satellite ground station, 2-node LoRa network, 5G-ready gateway, and AI-powered real-time hyperlocal weather forecasting.
+          Project SkyPulse was showcased during the inauguration of the VTU-VRIF-TCOE Hub and Spoke of Excellence on July 10, 2025, to Shri Jyotiraditya M. Scindia, Shri Sharan Prakash Patil, and Dr. S. Vidyashankar. Developed by IEEE BMSIT students and ComSoc ExCom members under the guidance of Dr. Anitha V. R., the pilot features an SDR satellite ground station, 2-node LoRa network, and 5G-ready gateway. It also enables AI-driven real-time hyperlocal weather forecasting.
         </p>
       </div>
       <div class="media-item">
         <img src="Open_Day_current_sensorNodeV1.0Pic.jpg" alt="COMP-SIF 2025 Keynote & Open Day" />
         <p class="media-description">
-          On March 21, 2025, IEEE Communications Society BMSIT&M Bangalore showcased flagship projects at the COMP-SIF 2025 Keynote & Open Day held at BMS Institute of Technology and Management. The event, themed "Computing for Sustainability and an Intelligent Future," featured live demos of IEEE SkyPulse and a Campus Radio audio streaming platform. The exhibits were visited by Prasant Misra, Ph.D., Chair-Elect of IEEE Bangalore Section, alongside faculty and students. The event strengthened community engagement and highlighted cutting-edge communication technologies.
+          On March 21, 2025, at COMP-SIF 2025 Keynote & Open Day, IEEE ComSoc BMSIT&M showcased flagship projects including SkyPulse and Campus Radio. The exhibits, visited by Prasant Misra, Ph.D., Chair-Elect of IEEE Bangalore Section, highlighted cutting-edge communication technologies and strengthened community engagement.
         </p>
       </div>
     </div>
@@ -205,12 +199,10 @@
             <img src="qr.jpg" />
           </div>
           <div class="qr-tagline">Contribute. Grow. Excel</div>
-          <button
-            class="cta-button"
-            onclick="window.open('https://forms.gle/n4g6HS8ncxMfbmNf8','_blank')"
-          >
+          <button class="cta-button" onclick="showApplyPopup()">
             Apply Now
           </button>
+          <div class="glowing-text">Applications are strictly open only for 2nd and 3rd year BMSIT&M students</div>
         </div>
       </section>
 
@@ -239,13 +231,17 @@
           "
         >
           <div>
+            <img src="EPICS.png" alt="EPICS in IEEE" style="height: 120px" />
+            <div style="color: #99ffff; margin-top: 0.5rem; font-size: 15px">
+              EPICS in IEEE
+            </div>
+          </div>
+          <div>
             <img
               src="BMSIT.png"
               alt="BMS Institute of Technology and Management"
               style="
                 height: 120px;
-                border: 3px solid #00ffff;
-                background: #fff;
                 padding: 15px;
                 border-radius: 8px;
               "
@@ -260,8 +256,6 @@
               alt="Green Circle NGO"
               style="
                 height: 120px;
-                border: 3px solid #00ff80;
-                background: #fff;
                 padding: 15px;
                 border-radius: 50%;
               "
@@ -278,10 +272,8 @@
             </div>
           </div>
           <div>
-            <img src="EPICS.png" alt="EPICS in IEEE" style="height: 120px" />
-            <div style="color: #99ffff; margin-top: 0.5rem; font-size: 15px">
-              EPICS in IEEE
-            </div>
+            <img src="APS_MTTS.png" alt="IEEE AP-S and MTT-S " style="height: 120px" />
+            <div style="color: #99ffff; margin-top: 0.5rem; font-size: 15px">IEEE AP-S &amp; MTT-S BMSIT</div>
           </div>
           <div>
             <img
@@ -289,11 +281,7 @@
               alt="IEEE ComSoc"
               style="height: 120px"
             />
-            <div style="color: #99ffff; margin-top: 0.5rem; font-size: 15px">IEEE ComSoc</div>
-          </div>
-          <div>
-            <img src="APS_MTTS.png" alt="IEEE AP-S and MTT-S" style="height: 120px" />
-            <div style="color: #99ffff; margin-top: 0.5rem; font-size: 15px">IEEE AP-S &amp; MTT-S</div>
+            <div style="color: #99ffff; margin-top: 0.5rem; font-size: 15px">IEEE ComSoc BMSIT</div>
           </div>
         </div>
       </div>
@@ -307,7 +295,8 @@
         </div>
         <div class="footer-center">
           <div class="contact-text">📧 skypulse@ieee-comsoc.org</div>
-          
+          <div class="contact-text">📞 Nitish K S (Principal investigator) +91 80732 51956</div>
+          <div class="contact-text">📞 Tarun Patil (Technical Lead) +91 84314 13296</div>
         </div>
         <div class="footer-right">
           <div class="social-links">

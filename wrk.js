@@ -1,3 +1,8 @@
+function showApplyPopup() {
+  if (confirm("Open to only 2nd and 3rd years. Do you wish to proceed?")) {
+    window.open('https://forms.gle/n4g6HS8ncxMfbmNf8', '_blank');
+  }
+}
 
 function scrollToSection(sectionId) {
   const element = document.getElementById(sectionId);
@@ -25,12 +30,22 @@ const observer = new IntersectionObserver((entries) => {
 }, observerOptions);
 
 document.addEventListener("DOMContentLoaded", () => {
+  // Handle all sections
   const sections = document.querySelectorAll("section");
   sections.forEach((section) => {
     section.style.opacity = "0";
     section.style.transform = "translateY(30px)";
     section.style.transition = "opacity 0.6s ease, transform 0.6s ease";
     observer.observe(section);
+  });
+
+  // Handle hero buttons with the same initial styles
+    const heroButtons = document.querySelectorAll(".hero-join-btn, .cta-button");
+    heroButtons.forEach((button, index) => {
+    button.style.opacity = "0";
+    button.style.transform = "translateY(30px)";
+    button.style.transition = `opacity 0.8s ease ${index * 0.4}s, transform 0.8s ease ${index * 0.4}s`;
+    observer.observe(button);
   });
 });
 
